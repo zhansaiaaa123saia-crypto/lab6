@@ -1,0 +1,63 @@
+Email 1: 0 lines
+Email 2: 0 lines
+Email 3: 0 lines
+Email 4: 6 lines
+   Subject: [sakai] svn commit: r39769 - in gradebook/trunk/app/ui/src: java/org/sakaiproject/tool/gradebook/ui/helpers/beans java/org/sakaiproject/tool/gradebook/ui/helpers/producers webapp/WEB-INF webapp/WEB-INF/bundle
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/applicationContext.xml
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/bundle/messages.properties
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/requestContext.xml
+Email 5: 0 lines
+Email 6: 16 lines
+   Subject: [sakai] svn commit: r39765 - in gradebook/trunk/app: business/src/java/org/sakaiproject/tool/gradebook/business business/src/java/org/sakaiproject/tool/gradebook/business/impl ui ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers ui/src/webapp/WEB-INF ui/src/webapp/WEB-INF/bundle ui/src/webapp/content/templates
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordBean.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/AssignmentGradeRecordCreator.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryGradeEntityProvider.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/params/GradeGradebookItemViewParams.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/GradeGradebookItemProducer.java
+   gradebook/trunk/app/ui/src/webapp/content/templates/grade-gradebook-item.html
+   gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/GradebookManager.java
+   gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+   gradebook/trunk/app/ui/pom.xml
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/beans/GradebookItemBean.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/entity/GradebookEntryEntityProvider.java
+   gradebook/trunk/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/helpers/producers/AddGradebookItemProducer.java
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/applicationContext.xml
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/bundle/messages.properties
+   gradebook/trunk/app/ui/src/webapp/WEB-INF/requestContext.xml
+Email 7: 0 lines
+Email 8: 0 lines
+Email 9: 0 lines
+Email 10: 0 lines
+Email 11: 0 lines
+Email 12: 0 lines
+Email 13: 4 lines
+   Subject: [sakai] svn commit: r39758 - in gradebook/trunk: app/business/src/java/org/sakaiproject/tool/gradebook/business/impl service/api/src/java/org/sakaiproject/service/gradebook/shared service/impl/src/java/org/sakaiproject/component/gradebook
+   gradebook/trunk/app/business/src/java/org/sakaiproject/tool/gradebook/business/impl/GradebookManagerHibernateImpl.java
+   gradebook/trunk/service/api/src/java/org/sakaiproject/service/gradebook/shared/GradebookService.java
+   gradebook/trunk/service/impl/src/java/org/sakaiproject/component/gradebook/GradebookServiceHibernateImpl.java
+Email 14: 0 lines
+Email 15: 0 lines
+Email 16: 0 lines
+Email 17: 0 lines
+Email 18: 0 lines
+Email 19: 0 lines
+Email 20: 0 lines
+Email 21: 0 lines
+Email 22: 0 lines
+Email 23: 0 lines
+Email 24: 0 lines
+Email 25: 0 lines
+Email 26: 5 lines
+   Subject: [sakai] svn commit: r39743 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+   gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+   svn merge -c 39403 https://source.sakaiproject.org/svn/gradebook/trunk
+   U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+   svn log -r 39403 https://source.sakaiproject.org/svn/gradebook/trunk
+Email 27: 5 lines
+   Subject: [sakai] svn commit: r39742 - gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui
+   gradebook/branches/oncourse_2-4-2/app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+   svn merge -c 35014 https://source.sakaiproject.org/svn/gradebook/trunk
+   U    app/ui/src/java/org/sakaiproject/tool/gradebook/ui/RosterBean.java
+   svn log -r 35014 https://source.sakaiproject.org/svn/gradebook/trunk
